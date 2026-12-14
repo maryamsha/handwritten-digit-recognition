@@ -1,4 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
-*.pb linguist-vendored
+*.pb linguist-detectable=false
 *.py linguist-language=Python
